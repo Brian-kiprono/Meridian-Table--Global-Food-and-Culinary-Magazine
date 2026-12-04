@@ -1,0 +1,196 @@
+import type { Story } from '../types/editorial';
+
+export const STORIES: Story[] = [
+  {
+    id: 'st-sourdough-hearth',
+    slug: 'geography-of-the-hearth-sourdough',
+    title: 'The Quiet Geography of the Hearth',
+    subtitle: 'How grain variety, stone-milling speed, and hydration rewrite the character of a country loaf.',
+    deck: 'Across small European bakeries returning to local cereal varieties, flavor no longer begins in the proofing basket—it begins in how gently the stone mill turns.',
+    category: 'Food Culture',
+    regionSlug: 'europe',
+    authorId: 'chef-claire-morel',
+    authorName: 'Claire Morel',
+    publishedAt: '2026-11-22',
+    readingMinutes: 7,
+    issueNumber: 14,
+    mediaId: 'hero_sourdough',
+    featured: true,
+    status: 'published',
+    weeklyViews: 2420,
+    sections: [
+      {
+        heading: 'Stone, Temperature, and the Living Germ',
+        paragraphs: [
+          'In high-speed industrial roller mills, wheat berries are stripped of bran and oil-rich germ so flour can sit on warehouse shelves for months without turning rancid. What disappears alongside those lipids is almost everything that smells of toasted hazelnut, warm straw, and dry earth when a loaf leaves the oven.',
+          'By contrast, traditional granite stone milling grinds the whole berry in a single slow pass. Because stone-milled T80 and T110 flours retain portions of the germ, they drink more water during autolyse and ferment noticeably faster under wild lactic acid bacteria.',
+        ],
+        pullQuote:
+          'A great country loaf is not built on theatrics of crumb holes; it is built on how clean the fermentation smells the morning after baking.',
+      },
+      {
+        heading: 'Reading Dough by Touch Instead of Clock',
+        paragraphs: [
+          'Every kitchen carries a distinct thermal rhythm. Two bakers following identical gram weights in Lyon and Oslo will record bulk fermentation times separated by ninety minutes solely from ambient water temperature and seasonal humidity.',
+          'Learning to recognize dough readiness—a supple jiggle when the vessel is nudged, rounded edges clinging lightly to the bowl wall, and a faint aroma of bruised green apple—replaces rigid schedules with observational craft.',
+        ],
+        figure: {
+          mediaId: 'hero_sourdough',
+          figureNumber: 'Fig. 1',
+          caption: 'High-extraction stone-milled crumb paired with cultured butter and flaky sea salt.',
+        },
+      },
+    ],
+    footnotes: [
+      '1. Extraction rates such as French T65 and T80 refer to the mineral ash percentage remaining after controlled combustion, indicating bran retention.',
+      '2. Cool overnight retards (4°C) slow Saccharomyces yeast activity faster than cold-tolerant lactic bacteria, sharpening aromatic complexity.',
+    ],
+    relatedStorySlugs: ['quiet-chemistry-of-kombu-dashi', 'emilia-romagna-wooden-board-craft'],
+    relatedRecipeSlugs: ['wild-fermented-country-sourdough'],
+  },
+  {
+    id: 'st-kyoto-dashi',
+    slug: 'quiet-chemistry-of-kombu-dashi',
+    title: 'Sixty-Five Degrees: The Quiet Chemistry of Dashi',
+    subtitle: 'Why Kyoto soup makers watch water pearls instead of a rolling boil.',
+    deck: 'Long before umami was isolated in a laboratory, Kansai cooks mastered a gentle thermal threshold that separates sweet marine clarity from bitter kelp mucilage.',
+    category: 'Food Science',
+    regionSlug: 'asia',
+    authorId: 'chef-kenji-takahashi',
+    authorName: 'Kenji Takahashi',
+    publishedAt: '2026-11-16',
+    readingMinutes: 6,
+    issueNumber: 14,
+    mediaId: 'kyoto_dashi',
+    featured: true,
+    status: 'published',
+    weeklyViews: 1960,
+    sections: [
+      {
+        heading: 'Synergy in Clear Liquid',
+        paragraphs: [
+          'When dried kelp steeps gently between 60°C and 65°C, free glutamic acid dissolves cleanly into soft water while undesirable alginates and bitter tannins remain locked inside the frond walls. Let the pot cross 80°C with the kombu still submerged and the broth clouds almost immediately.',
+          'Adding thin shavings of smoked, fermented bonito (katsuobushi) off the flame introduces inosinate. Together, glutamate from seaweed and inosinate from fish multiply perceived savory depth severalfold without requiring added fat or heavy reduction.',
+        ],
+        pullQuote:
+          'Dashi is the rare culinary foundation whose strength lies in what is intentionally left out of the pot.',
+      },
+      {
+        heading: 'Water Mineral Balance and Clay Vessels',
+        paragraphs: [
+          'Kyoto’s famously soft groundwater allows kombu proteins to hydrate rapidly without calcium interference. Heating in thick earthenware donabe slows the thermal climb, giving home cooks generous margin before extraction overshoots.',
+        ],
+      },
+    ],
+    footnotes: [
+      '1. Kikunae Ikeda identified monosodium glutamate in kombu broth in 1908 at Tokyo Imperial University.',
+    ],
+    relatedStorySlugs: ['geography-of-the-hearth-sourdough', 'saffron-and-spice-routes'],
+    relatedRecipeSlugs: ['kyoto-matsutake-kombu-dashi'],
+  },
+  {
+    id: 'st-west-african-jollof',
+    slug: 'smoke-tomatoes-and-west-african-rice',
+    title: 'Smoke, Tomato Paste, and the Geometry of Party Jollof',
+    subtitle: 'Tracing the West African rice dish shaped by regional chilies, parboiled grain, and firewood patience.',
+    deck: 'From Senegal’s coastal ceebu jën roots to Lagos and Accra celebratory pots, West African rice cooking proves that reduction—not water—carries flavor.',
+    category: 'Culinary History',
+    regionSlug: 'africa',
+    authorId: 'chef-adebayo-mensah',
+    authorName: 'Tunde Mensah',
+    publishedAt: '2026-11-10',
+    readingMinutes: 8,
+    issueNumber: 14,
+    mediaId: 'west_african_jollof',
+    featured: true,
+    status: 'published',
+    weeklyViews: 2290,
+    sections: [
+      {
+        heading: 'A Coastal Heritage Across Borders',
+        paragraphs: [
+          'Historical scholarship traces the West African red-rice lineage back to Wolof coastal cooks in the Senegambia region, where broken rice simmered with fish, vegetables, and tomato paste evolved into thieboudienne. As cooks, traders, and families moved across West Africa, each region adapted the technique to local oils, rice varieties, and pepper cultivars.',
+          'In Nigeria and Ghana, party jollof earned its unmistakable depth from open-fire cast-iron cooking: frying concentrated tomato paste until brick-red, reducing fresh plum tomatoes and pungent Scotch bonnets until oil separates, and trapping steam above a fiercely hot base.',
+        ],
+        pullQuote:
+          'You never rush the obe ata reduction; if water still lingers in the tomato base, the rice steams in soup rather than spice oil.',
+      },
+      {
+        heading: 'Why Parboiled Grain Behaves Differently',
+        paragraphs: [
+          'Steaming paddy rice in the husk prior to milling drives surface starches inward, hardening each kernel. That preparation lets jollof absorb dense, oily pepper reductions without collapsing into porridge—yielding separate, resilient grains coated in smoky aromatics.',
+        ],
+      },
+    ],
+    footnotes: [
+      '1. Parboiling rice prior to hulling also retains higher B-vitamin content within the endosperm.',
+    ],
+    relatedStorySlugs: ['saffron-and-spice-routes', 'geography-of-the-hearth-sourdough'],
+    relatedRecipeSlugs: ['smoky-west-african-party-jollof'],
+  },
+  {
+    id: 'st-emilia-sfoglia',
+    slug: 'emilia-romagna-wooden-board-craft',
+    title: 'The Wooden Board and the Brass Fork',
+    subtitle: 'Why surface friction between maple wood and egg pasta defines northern Italian texture.',
+    deck: 'In Bologna’s sfoglia workshops, thickness is only half the discipline; the microscopic grain of seasoned wood turns smooth dough into a sauce-catching canvas.',
+    category: 'Traditional Cooking',
+    regionSlug: 'europe',
+    authorId: 'chef-lorenzo-ferri',
+    authorName: 'Lorenzo Ferri',
+    publishedAt: '2026-10-30',
+    readingMinutes: 5,
+    issueNumber: 14,
+    mediaId: 'chanterelle_tagliatelle',
+    featured: false,
+    status: 'published',
+    weeklyViews: 1180,
+    sections: [
+      {
+        heading: 'Porosity Over Polish',
+        paragraphs: [
+          'Press fresh egg dough through polished steel rollers and the sheet emerges glassy. Roll the same dough across an unsealed hardwood spianatoia with a long beechwood mattarello, and tiny fibrous ridges open along the dough surface.',
+          'When boiled for two minutes and tossed off the flame with butter, mushroom liquor, and aged Parmigiano, those microscopic ridges hold emulsion evenly along every ribbon.',
+        ],
+      },
+    ],
+    footnotes: [],
+    relatedStorySlugs: ['geography-of-the-hearth-sourdough'],
+    relatedRecipeSlugs: ['chanterelle-egg-tagliatelle'],
+  },
+  {
+    id: 'st-saffron-spice-routes',
+    slug: 'saffron-and-spice-routes',
+    title: 'Threads of Crocin: How Whole Spices Outlast Powder',
+    subtitle: 'From dried saffron stigmas to fresh turmeric rhizomes, a guide to extracting volatile oils cleanly.',
+    deck: 'Volatile aroma compounds evaporate within weeks of industrial grinding. Buying whole pods, bark, and dried stigmas restores precision to everyday cooking.',
+    category: 'Ingredients',
+    regionSlug: 'middle-east',
+    authorId: 'chef-ananya-nair',
+    authorName: 'Ananya Nair',
+    publishedAt: '2026-10-19',
+    readingMinutes: 6,
+    issueNumber: 13,
+    mediaId: 'saffron_spices',
+    featured: false,
+    status: 'published',
+    weeklyViews: 1540,
+    sections: [
+      {
+        heading: 'Water-Soluble vs. Fat-Soluble Aromatics',
+        paragraphs: [
+          'Not every spice blooms in hot oil. Saffron’s vibrant golden crocin and floral safranal extract far more evenly when crushed with a pinch of sea salt or sugar and steeped in warm water, wine, or stock prior to entering the pan.',
+          'Green cardamom and star anise, conversely, carry fat-soluble terpenes that open rapidly in gently warmed ghee, coconut oil, or butter—provided temperatures remain low enough to avoid scorching delicate seed hulls.',
+        ],
+        figure: {
+          mediaId: 'saffron_spices',
+          figureNumber: 'Fig. 2',
+          caption: 'Saffron stigmas, green cardamom, star anise, and fresh sliced turmeric rhizome.',
+        },
+      },
+    ],
+    footnotes: [],
+    relatedStorySlugs: ['quiet-chemistry-of-kombu-dashi'],
+    relatedRecipeSlugs: ['cardamom-turmeric-golden-braise', 'seared-scallop-saffron-beurre-blanc'],
+  },
+];

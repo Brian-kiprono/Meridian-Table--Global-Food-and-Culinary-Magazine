@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/recipes</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/recipes/wild-fermented-country-sourdough</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/recipes/chanterelle-egg-tagliatelle</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/recipes/smoky-west-african-party-jollof</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/recipes/kyoto-matsutake-kombu-dashi</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/recipes/seared-scallop-saffron-beurre-blanc</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/recipes/cardamom-turmeric-golden-braise</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/stories</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/stories/quiet-chemistry-of-kombu-dashi</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/stories/geography-of-the-hearth-sourdough</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/stories/smoke-tomatoes-and-west-african-rice</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/stories/emilia-romagna-wooden-board-craft</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/regions</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/ingredients</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/chefs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/issues</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/about</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>/contact</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+</urlset>

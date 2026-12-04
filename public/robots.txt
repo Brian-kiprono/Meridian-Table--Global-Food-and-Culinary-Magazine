@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /editorial-desk
+Disallow: /account
+
+Sitemap: /sitemap.xml

@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Table",
+  "description": "An international culinary publication celebrating global food cultures, authentic recipes, ingredient craft, and editorial gastronomy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
